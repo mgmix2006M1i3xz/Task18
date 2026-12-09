@@ -50,3 +50,9 @@ lab18_structs/
 gcc src/main.c -o lab18 -lm
 ./lab18
 ```
+
+## Блок-схема
+
+<img width="412" height="875" alt="image" src="https://github.com/user-attachments/assets/71ab9a59-f2cd-4a8f-a6ea-b88e359b2c21" />
+
+
